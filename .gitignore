@@ -1,0 +1,16 @@
+venv/
+data/
+runs/
+outputs/predictions/
+outputs/tracking/
+*.pt
+*.onnx
+*.zip
+*.tar.gz
+__pycache__/
+*.pyc
+.env
+kaggle.json
+
+kaggle.json
+__pycache__/

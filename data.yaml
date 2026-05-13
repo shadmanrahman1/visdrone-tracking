@@ -1,0 +1,10 @@
+path: F:/Skill_WORK/CODE/ANTLS/data
+
+train: images/train
+val:   images/val
+
+nc: 3
+names:
+  0: pedestrian
+  1: person
+  2: car
