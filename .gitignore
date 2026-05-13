@@ -14,3 +14,5 @@ kaggle.json
 
 kaggle.json
 __pycache__/
+
+*.pt
