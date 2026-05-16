@@ -1,18 +1,25 @@
+﻿# ---- Directories ----
 venv/
 data/
 runs/
+__pycache__/
+
+# ---- Output subfolders (too large for Git) ----
 outputs/predictions/
 outputs/tracking/
+
+# ---- Model weights ----
 *.pt
 *.onnx
+
+# ---- Archives ----
 *.zip
 *.tar.gz
-__pycache__/
+
+# ---- Python ----
 *.pyc
+*.pyo
+
+# ---- Secrets ----
+kaggle.json
 .env
-kaggle.json
-
-kaggle.json
-__pycache__/
-
-*.pt
